@@ -24,7 +24,7 @@ Supervised learning uses labeled data to train models for predictions. It is div
 
 ### 2. Regression - (Gradio App)
 
-- **Linear Regression** – [Linear Regression Repo](https://github.com/AKASH-RJ/linear-reg)  
+- **Linear Regression** – [Linear Regression Repo](https://github.com/AKASH-RJ/linear-regression)  
 - **Ridge Regression** – [Ridge Regression Repo](https://github.com/AKASH-RJ/ridge-reg)  
 - **Lasso Regression** – [Lasso Regression Repo](https://github.com/AKASH-RJ/lasso-reg)  
 - **Elastic Net Regression** – [Elastic Net Repo](https://github.com/AKASH-RJ/elastic_net)
